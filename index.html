@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MaeBloom Braids</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#4a006f,#8d00b8,#d000ff);
+color:white;
+
+}
+
+header{
+
+text-align:center;
+padding:50px 20px;
+
+}
+
+header img{
+
+width:170px;
+height:170px;
+border-radius:50%;
+background:white;
+padding:10px;
+box-shadow:0 0 25px rgba(255,255,255,.4);
+
+}
+
+h1{
+
+font-size:52px;
+margin-top:20px;
+
+}
+
+p{
+
+opacity:.9;
+
+}
+
+.btn{
+
+display:inline-block;
+margin-top:25px;
+padding:15px 35px;
+background:#ff4df0;
+border-radius:40px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.05);
+background:#ff7cf5;
+
+}
+
+section{
+
+width:90%;
+max-width:1100px;
+margin:auto;
+padding:70px 0;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(18px);
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 35px rgba(0,0,0,.25);
+
+}
+
+h2{
+
+margin-bottom:25px;
+font-size:35px;
+
+}
+
+table{
+
+width:100%;
+border-collapse:collapse;
+
+}
+
+th{
+
+background:#ff53ef;
+padding:18px;
+
+}
+
+td{
+
+padding:16px;
+border-bottom:1px solid rgba(255,255,255,.15);
+
+}
+
+tr:hover{
+
+background:rgba(255,255,255,.08);
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+
+}
+
+.photo{
+
+height:240px;
+border-radius:20px;
+background:rgba(255,255,255,.15);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:22px;
+
+}
+
+form{
+
+display:grid;
+gap:18px;
+
+}
+
+input,select,textarea{
+
+padding:15px;
+border:none;
+border-radius:15px;
+font-size:16px;
+
+}
+
+textarea{
+
+height:120px;
+
+}
+
+button{
+
+padding:16px;
+background:#ff4df0;
+border:none;
+color:white;
+font-size:18px;
+font-weight:bold;
+border-radius:15px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+button:hover{
+
+background:#ff83f6;
+
+}
+
+footer{
+
+text-align:center;
+padding:40px;
+opacity:.8;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="logo.png" alt="MaeBloom Logo">
+
+<h1>MaeBloom Braids</h1>
+
+<p>Votre spécialiste des coiffures afro</p>
+
+<a href="#rdv" class="btn">
+Prendre rendez-vous
+</a>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>💇 Tarifs</h2>
+
+<table>
+
+<tr>
+<th>Coiffure</th>
+<th>Prix</th>
+</tr>
+
+<tr>
+<td>Tresses collées</td>
+<td>20 €</td>
+</tr>
+
+<tr>
+<td>Barrel Twist / Fulani</td>
+<td>30 €</td>
+</tr>
+
+<tr>
+<td>Retwist + coiffure</td>
+<td>30 €</td>
+</tr>
+
+<tr>
+<td>Vanille / Tresses / Faux Locks</td>
+<td>30 €</td>
+</tr>
+
+<tr>
+<td>Départ de Locks Twist</td>
+<td>30 €</td>
+</tr>
+
+<tr>
+<td>Braids / Fulani avec mèches</td>
+<td>50 €</td>
+</tr>
+
+<tr>
+<td>Tresses collées avec mèches</td>
+<td>40 €</td>
+</tr>
+
+<tr>
+<td>Fulani Barrel avec mèches</td>
+<td>45 €</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>✨ Galerie</h2>
+
+<div class="grid">
+
+<div class="photo">Photo 1</div>
+<div class="photo">Photo 2</div>
+<div class="photo">Photo 3</div>
+<div class="photo">Photo 4</div>
+
+</div>
+
+</section>
+
+<section id="rdv">
+
+<div class="card">
+
+<h2>📅 Réserver un rendez-vous</h2>
+
+<form id="booking">
+
+<input
+type="text"
+placeholder="Nom"
+required>
+
+<input
+type="tel"
+placeholder="Téléphone"
+required>
+
+<select required>
+
+<option value="">Choisissez une coiffure</option>
+
+<option>Tresses collées</option>
+<option>Barrel Twist</option>
+<option>Fulani</option>
+<option>Retwist</option>
+<option>Vanille</option>
+<option>Faux Locks</option>
+<option>Braids avec mèches</option>
+
+</select>
+
+<input type="date" required>
+
+<input type="time" required>
+
+<textarea placeholder="Informations supplémentaires"></textarea>
+
+<button>
+Confirmer le rendez-vous
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+Paiements acceptés : Espèces • Wero
+
+<br><br>
+
+© MaeBloom Braids
+
+</footer>
+
+<script>
+
+document.getElementById("booking").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Merci ! Votre demande de rendez-vous a été envoyée.");
+
+});
+
+</script>
+
+</body>
+</html>
